@@ -20,7 +20,14 @@ The idea learning rate of 2 or more dimensions is the inverse of the Hessian ( a
 
 
 Process for building the Model
--Import the essiental libraires
+-Import the essentials libraries
 -Clean the data
 -build_model
 -train_model
+
+
+Examining the graph of the model
+- if the curve of the RMSE (or other loss functions?) doesn't even out 
+
+Ways to fine tune
+-Change hyperparameters
