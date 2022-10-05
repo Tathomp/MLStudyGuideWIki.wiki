@@ -1,5 +1,9 @@
 Google's ML Glossary: https://developers.google.com/machine-learning/glossary
 
+Artificial Intelligence - A technique that enables machines to mimic human behavior
+ML - AI using algorithms trained with data
+Deep learning - ML that uses neural networks
+
 Batch Size - Number of examples in a batch
 
 Convergence - The state at which loss and validation loss change very little or not at all with each iteration. Deep learning can sometimes have false converangce 
