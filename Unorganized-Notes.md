@@ -28,6 +28,7 @@ Process for building the Model
 
 Examining the graph of the model
 - if the curve of the RMSE (or other loss functions?) doesn't even out 
+- Spiking probably means to high of a learning rate
 
 Ways to fine tune
 -Change hyperparameters
